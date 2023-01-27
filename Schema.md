@@ -61,3 +61,12 @@
 | name        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## story_tags
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| story_id    | integer   | not null, foreign key |
+| tag_id      | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
