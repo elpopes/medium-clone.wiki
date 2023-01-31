@@ -50,8 +50,8 @@
         photos: {
             1: {
                 id: 1,
-                url: "https://vignette.wikia.nocookie.net/lotr/images/6/68/Middle-earth_map.jpg"
-                caption: "A map of middle-earth"
+                url: "https://vignette.wikia.nocookie.net/lotr/images/6/68/Middle-earth_map.jpg",
+                caption: "A map of middle-earth",
                 credit: "Bilbo Baggins"
                 created_at: "2023-12-01 12:00:20"
             }
