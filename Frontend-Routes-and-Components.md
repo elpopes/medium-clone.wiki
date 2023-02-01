@@ -1,1 +1,20 @@
-I'm guessing this is where the react info is
+## Frontend Routes
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `StoryIndex`
+    * `StoryIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `StoryIndex`
+    * `StoryIndexItem`
+* `/stories/new`
+  * `StoryForm`
+* `/stories/:storyId`
+  * `StoryShow`
+* `/stories/:storyId/edit`
+  * `StoryForm`
