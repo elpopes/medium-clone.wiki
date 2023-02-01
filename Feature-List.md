@@ -8,7 +8,7 @@
 * Signed in users can add a photo for a story
 * Signed in users can format their story show page
 * Users can view stories show page
-* Users can vie show page for single stories
+* Users can view show page for single stories
 ### 4. Authors (02/12/2023, 2 days)
 * Users can view/edit profile when logged in
 * Users can upload a profile pic
