@@ -21,7 +21,7 @@
 * Users can view all tags
 * Signed in users can tag a story
 * Signed in users can create a new tag
-### 7. Bonus: Claps (02/16/2023, 1 day
+### 7. Bonus: Claps (02/16/2023, 1 day)
 * Users can see how many claps a story has received
 * Signed in users can applause a story
 * Signed in users can view all stories they have applauded 
