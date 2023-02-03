@@ -1,4 +1,7 @@
+Welcome to my full stack clone wiki!
+
 # Medium Clone Design Documents
+[Medium Live](https://medium.com/)
 
 * [Features](https://github.com/elpopes/medium-clone/wiki/Feature-List)
 * [Schema](https://github.com/elpopes/medium-clone/wiki/Schema)
